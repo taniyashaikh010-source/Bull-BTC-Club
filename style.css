@@ -1,0 +1,201 @@
+body{
+ 
+  /* height: 100vh;
+  display: grid;
+  place-items: center; */
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center;     /* Center vertically */
+  background: #f8f8f8;     /* Same as your Figma bg */
+}
+
+
+.card{
+/* height: 950px;width: 1550px;
+background-color:white;
+border-radius: 10px;
+border: 1px solid #ccc;   /* optional border */
+/* box-shadow: 0px 4px 8px grey;
+margin: 0;
+  height: 100vh;
+  display: grid;
+  place-items: center; */ */
+  background white;
+  border-radius: 16px;box-shadow: 0px 4px 8px grey;
+  
+  padding: 20px 50px;
+  display: flex;justify-content: center;
+  gap: 20px;
+
+}
+/* .cyl{
+  width: 219px;
+  height: 9px; background-color: #d4d0d0;
+  border-radius:10px;
+   justify-self: center;
+   margin: 40px;
+} */
+
+.main{
+padding: 10px 10px 10px 10px;
+  width: 1440px;height: 950px;
+  background-color;border-radius: 20px;
+  display: flex;justify-content:flex-start;gap: 35px;
+
+}
+h2{
+  font-family: 'Jost', sans-serif;
+}
+.h3{
+  color: #4A4A4A;font-family: 'Jost', sans-serif;
+}
+a{
+  color: #B600D1;font-family: 'Jost', sans-serif;
+}
+.content{
+  display: flex;gap: 5px
+   ;display: flex;flex-wrap: wrap;
+}
+.content1{
+  display: flex;flex-wrap: wrap;gap: 60px;
+}
+.right1{
+  display: flex;flex-wrap: wrap;gap: 30px
+  ;margin-top: 15px;
+}
+.para{
+  margin-top: 15px;justify-content: center;text-align: 
+  justify;word-spacing: 10px;
+   height: 0.8px;  font-family: 'Jost', sans-serif;color: #6F6F6F;
+}
+.line{
+    font-family: 'Jost', sans-serif;
+    display: flex;gap: 200px;
+    margin-top: 100px;color: #6F6F6F;
+}
+.author {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 12px; 
+  margin-top: 20px;
+}
+
+.author img {
+  width: 40px;  
+  height: 40px;
+  border-radius: 50%;
+}
+
+.author1 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 12px; 
+  margin-top: 1px;margin-left: 80px;
+}
+
+.btn{
+  margin-top: 35px;
+}
+
+.icons{
+  display: flex;justify-content: right;gap: 8px
+  ;margin-top: 5px;
+}
+p{
+   display: flex;justify-content: right;gap: 8px
+  ;margin-top: 5px;
+}
+ .owner-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 20px 0;font-family: 'Jost', sans-serif
+    }
+
+    .owner-box img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;font-family: 'Jost', sans-serif
+    }
+
+    .price {
+      margin: 20px 0;
+      font-size: 30px;font-family: 'Jost', sans-serif;
+      display: flex;flex-direction: column;
+    }
+
+    .price span {
+      display: block;
+      font-size: 14px;font-family: 'Jost', sans-serif
+      color; #555;
+      
+    }
+
+    .stock {
+      font-weight: bold;font-family: 'Jost', sans-serif
+      ;margin-left:80%;
+    
+    }
+
+    .terms {
+      margin: 15px 0;font-family: 'Jost', sans-serif;
+      font-size: 14px;
+    }
+
+    .buy-btn {
+      width: 50%;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(90deg, #6a11cb, #fc25a6);
+      cursor: pointer;
+    }
+    .but{
+  display: flex;gap: 20px;align-items: center;border:
+
+}
+.btn {
+      padding: 10px 25px;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: 600;
+      border: 2px solid #666;
+      background: transparent;
+      color: #999;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    /* Active Button with Gradient Border */
+    .btn.active {
+      border: 2px solid transparent;
+      background: linear-gradient(#fffcfc, #fbf6f6) padding-box, 
+                  linear-gradient(90deg, #4a00e0, #ff00cc) border-box;
+      color: #ff00cc;
+    }
+
+    .btn:hover {
+      color: #000000;
+      border-color: #aaa;
+    }
+    .icons{
+      margin-top: 50px;gap: 8px;
+      margin-left: 70px;
+    }
+    .main-but{
+      display: flex;justify-content: space-between;
+    }
+    .com{
+      display: flex;justify-content: space-between;
+    }
+    .main .left img{
+      height: 704px;width: 704px;
+    }
+    
